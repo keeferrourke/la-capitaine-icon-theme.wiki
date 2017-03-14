@@ -1,4 +1,4 @@
-# Submitting pull requests
+# Submitting Pull Requests
 The guidelines for submitting a pull request are much looser than icon request submissions. In general I just want the following information:
 
  * a brief description of the changes that you've made
