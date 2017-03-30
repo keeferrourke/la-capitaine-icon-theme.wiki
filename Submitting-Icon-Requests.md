@@ -36,7 +36,7 @@ Please title your issue as **[Request] _Name of Application_**.
 > Terminal=false
 > Icon=dassault-systemes.draftsight
 > MimeType=image/vnd.dwg;image/vnd.dwt;image/vnd.dxf;application-vnd.dassault-systemes.draftsight-dwg;application-vnd.dassault-systemes.draftsight-dwt;application-vnd.dassault-systemes.draftsight-dxf
-Categories=Application;Graphics;2DGraphics;RasterGraphics;
+> Categories=Application;Graphics;2DGraphics;RasterGraphics;
 > ```
 
 
