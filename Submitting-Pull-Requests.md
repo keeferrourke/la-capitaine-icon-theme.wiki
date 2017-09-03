@@ -7,6 +7,8 @@ The guidelines for submitting a pull request are much looser than icon request s
 ## Submitting new icons or icon revisions
 Community submissions are welcome, provided that they fit with the macOS / Material hybrid design that the rest of La Capitaine follows. When submitting new desktop application icons (or revisions to existing icons), I request that you also attach a 128x128 raster copy of the icon in your pull request, as well as the information listed above.
 
+If you are making a new icon, please use the [provided template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg). Instructions are provided inside the template file.
+
 ### Example pull request with new icons
 > **New dialog-password icon**
 >
