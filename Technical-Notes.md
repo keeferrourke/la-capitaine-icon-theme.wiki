@@ -49,8 +49,8 @@ sudo dnf install tidy
 Once you have both utilities, you can clean and format your SVG files as follows:
 
 ```
-svgcleaner myfile.svg myfile.svg
-tidy -q -xml -indent -wrap 0 -m file-manager.svg
+svgcleaner MYFILE.svg MYFILE.svg
+tidy -q -xml -indent -wrap 0 -m MYFILE.svg
 ```
 
 Please manually verify that the file renders correctly after you have finished processing it.
