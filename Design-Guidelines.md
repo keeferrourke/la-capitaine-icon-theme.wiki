@@ -92,10 +92,10 @@ Only use shadows when the symbol on the icon is intended to be "protruded" from 
   * The second stop should end 70% to 75% of the width of the object causing the shadow.
 * `opacity="0.2"` on the shadow `path`.
 
-# Fonts
+## Fonts
 Should any icons require text of any kind, you should use a font from the Roboto family:
   * Roboto (Sans Serif; regular or light)
-  * Roboto Slab (serif; to be avoided unless there is good reason)
-  * Roboto Mono (mono-spaced font)
+  * Roboto Slab (Serif; to be avoided unless there is good reason)
+  * Roboto Mono (Mono-spaced font)
 
 This is of particular concern to mimetype icons, which usually include a short text-descriptor at the bottom of the image.
