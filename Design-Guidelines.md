@@ -1,7 +1,7 @@
 This document details some guidelines for designing icons for the La Capitaine project.
 This document is a work in progress, and is evolving as a set of guidelines are standardized for the project.
 
-# Principles
+# Design principles
 **Simple.** An icon shouldn't have too many elements, colors or variants. Avoid using photos and text when a graphical element can be used instead.
 
 **Functional.** People should be able to immediately recognize the meaning of an icon. An icon should be designed in SVG for scaleability. 
@@ -10,12 +10,14 @@ This document is a work in progress, and is evolving as a set of guidelines are 
 
 **Creative.** Innovate by redesigning original logos and icons to fit into the icon set. Making an icon for an existing app doesn't mean copying the design of its default icon.
 
-**Maintainable.** Design goes all the way to the markup. Besides the visual elements of an icon, its markup code should be neat and clear for others to read and change. Metrics like size, shapes and color should be as simple as possible. For example, use `opacity="0.85"` and not `opacity="0.846"`.
+**Maintainable.** Design goes all the way to the mark-up. Besides the visual elements of an icon, its mark-up code should be neat and clear for others to read and change. Metrics like size, shapes and colour should be as simple as possible. For example, use `opacity="0.85"` and not `opacity="0.846"`.
 
+# Technical design details
+See also: [Technical Notes#good-svg-markup-practises](https://github.com/keeferrourke/la-capitaine-icon-theme/wiki/Technical-Notes#good-svg-markup-practices)
 ## Application icons
 When designing a new application icon ("app icon"), be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
 
-App icons should be sized at 44x44 px, centered on a 48x48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
+App icons should be sized at 44x44 px, centred on a 48x48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
 
 App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `places` and `mimetype` folders. These icons are usually displayed larger than symbolic and status icons.
 
@@ -62,7 +64,7 @@ Square icons can be used for any type of application.
 * Basic template: `<rect x="2" y="8" width="44" height="32" rx="2" />`
 
 ### Tilted square
-Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the center of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
+Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the centre of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
 * Width: 36.8px
 * Height: 36.8px
 * Rounded corners: 2px
