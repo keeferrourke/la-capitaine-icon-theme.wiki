@@ -12,8 +12,12 @@ This document is a work in progress, and is evolving as a set of guidelines are 
 
 **Maintainable.** Design goes all the way to the markup. Besides the visual elements of an icon, its markup code should be neat and clear for others to read and change. Metrics like size, shapes and color should be as simple as possible. For example, use `opacity="0.85"` and not `opacity="0.846"`.
 
-# App Icons
-"App icons" are used loosely to mean scaleable icons in the `apps`, `devices`, `places` and `mimetype` folders. These icons are usually displayed larger than symbolic and status icons.
+## Application icons
+When designing a new application icon ("app icon"), be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
+
+App icons should be sized at 44x44 px, centered on a 48x48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
+
+App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `places` and `mimetype` folders. These icons are usually displayed larger than symbolic and status icons.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Riotism/la-capitaine-icon-theme/master/mimetypes/scalable/application-image-tiff.svg?sanitize=true" alt="TIFF icon" />
@@ -30,38 +34,38 @@ This document is a work in progress, and is evolving as a set of guidelines are 
 </p>
 
 ## Shape and Size
-Icons are designed using predefined shapes and each have their own meaning. The shapes are designed to fit into a pixel grid of `48dp` by `48dp`, with all shapes given at least a `2dp` padding on all four sides with some icons given exceptions.
+Icons are designed using predefined shapes and each have their own meaning. The shapes are designed to fit into a pixel grid of `48px` by `48px`, with all shapes given at least a `2px` padding on all four sides with some icons given exceptions.
 
 ### Square
 Square icons can be used for any type of application.
-* Width: 38dp
-* Height: 38dp
-* Rounded corners: 2dp
+* Width: 38px
+* Height: 38px
+* Rounded corners: 2px
 * Basic template: `<rect x="5" y="5" width="38" height="38" rx="2" />`
 
 ### Circle
-* Radius: 22dp
-* Optional border: 2dp
+* Radius: 22px
+* Optional border: 2px
 * Basic template: `<circ cx="24" cy="24" r="22" />`
 * Border template: `<circ cx="24" cy="24" r="20" fill="none" stroke="url(#border)" stroke-width="2" />`
 
 ### Vertical rectangle
-* Width: 32dp
-* Height: 44dp
-* Rounded corners: 2dp
+* Width: 32px
+* Height: 44px
+* Rounded corners: 2px
 * Basic template: `<rect x="8" y="2" width="32" height="44" rx="2" />`
 
 ### Horizontal rectangle
-* Width: 44dp
-* Height: 32dp
-* Rounded corners: 2dp
+* Width: 44px
+* Height: 32px
+* Rounded corners: 2px
 * Basic template: `<rect x="2" y="8" width="44" height="32" rx="2" />`
 
 ### Tilted square
-Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8° anti-clockwise, with the center of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
-* Width: 36.8dp
-* Height: 36.8dp
-* Rounded corners: 2dp
+Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the center of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
+* Width: 36.8px
+* Height: 36.8px
+* Rounded corners: 2px
 * Basic template:
 ```
 <g transform="rotate(-8 24 24)">
@@ -80,7 +84,7 @@ The light source is from the top-left corner of the icon.
 ### Shadows
 Only use shadows when the symbol on the icon is intended to be "protruded" from the icon itself. This means that the symbol must "pop out" to form a layer on top of its badge to cause a shadow. As a rule of thumb, do not use shadows if the symbol on the icon is only in one color (usually black or white with some transparency), because these symbols are "engraved" into their badge.
 
-* Drawn 45° to the object causing the shadow.
+* Drawn 45&deg; to the object causing the shadow.
 * Use `linearGradient` with two stops.
   * The gradient path must be parallel to the shadow (at 45°).
   * The first stop is `#000` with `stop-opacity="1"`. The second stop is `#000` with `stop-opacity="0"`.
@@ -95,8 +99,3 @@ Should any icons require text of any kind, you should use a font from the Roboto
   * Roboto Mono (mono-spaced font)
 
 This is of particular concern to mimetype icons, which usually include a short text-descriptor at the bottom of the image.
-
-## Application icons
-When designing a new application icon, be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
-
-Application icons should be sized at 44x44 px, centered on a 48x48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
