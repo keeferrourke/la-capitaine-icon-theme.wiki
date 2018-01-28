@@ -1,5 +1,5 @@
 # Submitting an issue
-If you find a problem with La Capitaine, please open an issue. By default, the new issue form is populated with [this template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.github/ISSUE_TEMPLATE.md). If you are submitted an application icon request, use this template and see below.
+If you find a problem with La Capitaine, please open an issue. By default, the new issue form is populated with [this template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.github/ISSUE_TEMPLATE.md). If you are submitting an application icon request, use this template and see below.
 
 If you are reporting a bug or other issue, you may ignore the template form, but please be as explicit as possible with your problem.
 
