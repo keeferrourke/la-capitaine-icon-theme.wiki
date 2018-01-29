@@ -13,11 +13,11 @@ This document is a work in progress, and is evolving as a set of guidelines are 
 **Maintainable.** Design goes all the way to the mark-up. Besides the visual elements of an icon, its mark-up code should be neat and clear for others to read and change. Metrics like size, shapes and colour should be as simple as possible. For example, use `opacity="0.85"` and not `opacity="0.846"`.
 
 # Technical design details
-See also: [Technical Notes#good-svg-markup-practises](https://github.com/keeferrourke/la-capitaine-icon-theme/wiki/Technical-Notes#good-svg-markup-practices)
+See also: [Technical Notes#good-svg-markup-practices](https://github.com/keeferrourke/la-capitaine-icon-theme/wiki/Technical-Notes#good-svg-markup-practices)
 ## Application icons
 When designing a new application icon ("app icon"), be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
 
-App icons should be sized at 44x44 px, centred on a 48x48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
+App icons should be sized at 44×44 px, centred on a 48×48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
 
 App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `places` and `mimetype` folders. These icons are usually displayed larger than symbolic and status icons.
 
@@ -100,9 +100,9 @@ Only use shadows when the symbol on the icon is intended to be "protruded" from 
 * `opacity="0.2"` on the shadow `path`.
 
 ## Fonts
-Should any icons require text of any kind, you should use a font from the Roboto family:
+Should any icons require text of any kind, you should use a font from the [Roboto family](https://fonts.google.com/specimen/Roboto):
   * Roboto (Sans Serif; regular or light)
   * Roboto Slab (Serif; to be avoided unless there is good reason)
   * Roboto Mono (Mono-spaced font)
 
-This is of particular concern to mimetype icons, which usually include a short text-descriptor at the bottom of the image.
+This particularly concerns mimetype icons, which usually include a short text descriptor at the bottom of the image.
