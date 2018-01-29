@@ -91,7 +91,9 @@ La Capitaine relies heavily on gradients but doesn't abuse it. In most cases, th
   * Border gradient must stretch from the top-left corner of the border (`#FFF`) to the bottom-right corner of the border (`#DDD`).
 
 ### Shadows
-Only use shadows when the symbol on the icon is intended to be "protruded" from the icon itself. This means that the symbol must "pop out" to form a layer on top of its badge to cause a shadow. As a rule of thumb, do not use shadows if the symbol on the icon is only in one colour (usually black or white with some transparency), because these symbols are "engraved" into their badge.
+No icon nor its border should have a drop shadow. Shadows should only be applied to graphical elements within an icon.
+
+Only use long shadows when the symbol on the icon is intended to be "protruded" from the icon itself. This means that the symbol must "pop out" to form a layer on top of its badge to cause a shadow. As a rule of thumb, do not use shadows if the symbol on the icon is only in one colour (usually black or white with some transparency), because these symbols are "engraved" into their badge. Therefore, mimetype and folder icons should not have shadows.
 
 * Drawn 45&deg; to the object causing the shadow.
 * Use `linearGradient` with two stops.
