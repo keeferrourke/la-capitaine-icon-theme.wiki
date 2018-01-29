@@ -103,8 +103,8 @@ La Capitaine relies heavily on gradients but doesn't abuse it. In most cases, th
 
 * Icon badges must use a gradient.
 * Icon borders must use a gradient.
-  * Icon borders must use the following gradient stops: `<stop offset="0" stop-color="#DDD" />` and `<stop offset="1" stop-color="#FFF" />`
-  * Border gradient must stretch from the top-left corner of the border (`#FFF`) to the bottom-right corner of the border (`#DDD`).
+  * Icon borders must use the following gradient stops: `<stop offset="0" stop-color="#DDD" />` and `<stop offset="1" stop-color="#FFF" />` unless the design requires a non-white border
+  * Border gradient must stretch from the top-left corner of the border (`#FFF`) to the bottom-right corner of the border (`#DDD`). You can achieve this using `gradientTransform` attribute on `linearGradient`.
 
 ### Shadows
 No icon nor its border should have a drop shadow. Shadows should only be applied to graphical elements within an icon.
