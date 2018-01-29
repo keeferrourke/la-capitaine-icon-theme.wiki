@@ -69,6 +69,8 @@ Horizontal rectangles are usually used to convey dialog windows, such as the des
 * Basic template: `<rect x="2" y="8" width="44" height="32" rx="2" />`
 
 ### Tilted square
+Tilted squares convey motion and fun. They are generally used for creative applications like those for graphical manipulation and sound editing, recreational applications and games.
+
 Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the centre of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
 * Width: 36.8px
 * Height: 36.8px
