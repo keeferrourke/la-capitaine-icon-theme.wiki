@@ -2,7 +2,7 @@ This document details some guidelines for designing icons for the La Capitaine p
 This document is a work in progress, and is evolving as a set of guidelines are standardized for the project.
 
 # Design principles
-**Simple.** An icon shouldn't have too many elements, colors or variants. Avoid using photos and text when a graphical element can be used instead.
+**Simple.** An icon shouldn't have too many elements, colours or variants. Avoid using photos and text when a graphical element can be used instead.
 
 **Functional.** People should be able to immediately recognize the meaning of an icon. An icon should be designed in SVG for scaleability. 
 
@@ -79,17 +79,19 @@ Tilted square icons must be drawn as a square following the specifications below
     <rect x="5.8" y="5.8" width="36.8" height="36.8" rx="2" />
 </g>
 ```
-## Colors and Shadows
+## Colours and Shadows
 The light source is from the top-left corner of the icon.
 
-### Colors
+### Colours
+La Capitaine relies heavily on gradients but doesn't abuse it. In most cases, there shouldn't be more than two colours in a gradient. The colours used for gradients should not be too contrasting or subdued. The latest iterations of macOS and iOS aesthetics are good references to the degree of contrast and saturation required.
+
 * Icon badges must use a gradient.
 * Icon borders must use a gradient.
   * Icon borders must use the following gradient stops: `<stop offset="0" stop-color="#DDD" />` and `<stop offset="1" stop-color="#FFF" />`
   * Border gradient must stretch from the top-left corner of the border (`#FFF`) to the bottom-right corner of the border (`#DDD`).
 
 ### Shadows
-Only use shadows when the symbol on the icon is intended to be "protruded" from the icon itself. This means that the symbol must "pop out" to form a layer on top of its badge to cause a shadow. As a rule of thumb, do not use shadows if the symbol on the icon is only in one color (usually black or white with some transparency), because these symbols are "engraved" into their badge.
+Only use shadows when the symbol on the icon is intended to be "protruded" from the icon itself. This means that the symbol must "pop out" to form a layer on top of its badge to cause a shadow. As a rule of thumb, do not use shadows if the symbol on the icon is only in one colour (usually black or white with some transparency), because these symbols are "engraved" into their badge.
 
 * Drawn 45&deg; to the object causing the shadow.
 * Use `linearGradient` with two stops.
@@ -99,10 +101,13 @@ Only use shadows when the symbol on the icon is intended to be "protruded" from 
   * The second stop should end 70% to 75% of the width of the object causing the shadow.
 * `opacity="0.2"` on the shadow `path`.
 
-## Fonts
+## Text
+Text in icons should be used sparingly because it doesn't scale down well in low resolution systems. But when text is used, it should be converted into a `path`.
+
+### Font
 Should any icons require text of any kind, you should use a font from the [Roboto family](https://fonts.google.com/specimen/Roboto):
-  * Roboto (Sans Serif; regular or light)
-  * Roboto Slab (Serif; to be avoided unless there is good reason)
-  * Roboto Mono (Mono-spaced font)
+ * Roboto (Sans serif; regular or light)
+ * Roboto Slab (Serif; to be avoided unless there is good reason)
+ * Roboto Mono (Monospace font)
 
 This particularly concerns mimetype icons, which usually include a short text descriptor at the bottom of the image.
