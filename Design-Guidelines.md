@@ -36,7 +36,7 @@ App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `pl
 </p>
 
 ## Shape and Size
-Icons are designed using predefined shapes and each have their own meaning. The shapes are designed to fit into a pixel grid of `48px` by `48px`, with all shapes given at least a `2px` padding on all four sides with some icons given exceptions.
+Icons are designed using predefined shapes and each have their own meaning. The shapes are designed to fit into a pixel grid of `48px` by `48px`, with all shapes given at least a `2px` padding on all four sides with some icons given exceptions. 
 
 ### Square
 Square icons can be used for any type of application.
@@ -46,18 +46,23 @@ Square icons can be used for any type of application.
 * Basic template: `<rect x="5" y="5" width="38" height="38" rx="2" />`
 
 ### Circle
+Circle icons can be used for any type of application. If the original icon is circular, then it is usually better to use a circle when redesigning it.
 * Radius: 22px
 * Optional border: 2px
 * Basic template: `<circ cx="24" cy="24" r="22" />`
 * Border template: `<circ cx="24" cy="24" r="20" fill="none" stroke="url(#border)" stroke-width="2" />`
 
 ### Vertical rectangle
+Vertical rectangles are used for mimetype icons and icons that require that shape (like calculators).
+
 * Width: 32px
 * Height: 44px
 * Rounded corners: 2px
 * Basic template: `<rect x="8" y="2" width="32" height="44" rx="2" />`
 
 ### Horizontal rectangle
+Horizontal rectangles are usually used to convey dialog windows, such as the desktop or command line icons. 
+
 * Width: 44px
 * Height: 32px
 * Rounded corners: 2px
