@@ -40,8 +40,9 @@ Mimetype icons represent a type of file. Most of them use the metaphor of a phys
 * A short description of the file, usually the extension, must be included at the bottom of the icon.
   * Must follow guidelines on fonts below.
   * Colour: `#FFF` (white)
-  * Size: 40px
+  * Size: 6 (no units)
   * Anchored centre using `text-anchor="middle"` with `x="24"`
+  * Depending on the text itself, the y-position can vary from 43 to 44. For example, if the text is "py" then the y-position is 43; if the text is "js" then the y-position is 43.5; if the text is "JAVA" then the y-position is 44. This is a process of trial and error. 
 * The short description must be displayed against a shaded part at the bottom of the icon.
   * Height of shade part: 8px
   * Colour: `#000` (black)
