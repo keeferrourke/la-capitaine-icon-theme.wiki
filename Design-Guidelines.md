@@ -15,11 +15,11 @@ This document is a work in progress, and is evolving as a set of guidelines are 
 # Technical design details
 See also: [Technical Notes#good-svg-markup-practices](https://github.com/keeferrourke/la-capitaine-icon-theme/wiki/Technical-Notes#good-svg-markup-practices)
 ## Application icons
-When designing a new application icon ("app icon"), be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
+When designing a new application icon, be sure to use the provided [template](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/.product/template.svg).
 
-App icons should be sized at 44×44 px, centred on a 48×48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
+Application icons should be sized at 44×44 px, centred on a 48×48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
 
-App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `places` and `mimetype` folders. These icons are usually displayed larger than symbolic and status icons.
+Applicaiton icons are used loosely to mean scalable icons in the `apps`, `devices` and `places` folders. These icons are usually displayed larger than symbolic and status icons.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Riotism/la-capitaine-icon-theme/master/mimetypes/scalable/application-image-tiff.svg?sanitize=true" alt="TIFF icon" />
@@ -34,6 +34,19 @@ App icons are used loosely to mean scaleable icons in the `apps`, `devices`, `pl
 <img src="https://raw.githubusercontent.com/keeferrourke/la-capitaine-icon-theme/master/apps/scalable/github.svg?sanitize=true" alt="Github icon" />
 <img src="https://raw.githubusercontent.com/keeferrourke/la-capitaine-icon-theme/master/apps/scalable/inkscape.svg?sanitize=true" alt="Inkscape icon" />
 </p>
+
+## Mimetype icons
+Mimetype icons represent a type of file. Most of them use the metaphor of a physical piece of paper and follow the design guidelines for vertical rectangle-shaped icons. In addition, mimetypes should follow the guidelines below:
+* A short description of the file, usually the extension, must be included at the bottom of the icon.
+  * Must follow guidelines on fonts below.
+  * Colour: `#FFF` (white)
+  * Size: 40px
+  * Anchored centre (where y=24)
+* The short description must be displayed against a shaded part at the bottom of the icon.
+  * Height of shade part: 8px
+  * Colour: `#000` (black)
+  * Opacity: `0.6`
+  * The shaded part can be achieved through `clipPath` using a `rect` 
 
 ## Shape and Size
 Icons are designed using predefined shapes and each have their own meaning. The shapes are designed to fit into a pixel grid of `48px` by `48px`, with all shapes given at least a `2px` padding on all four sides with some icons given exceptions. 
@@ -82,7 +95,7 @@ Tilted square icons must be drawn as a square following the specifications below
 </g>
 ```
 ## Colours and Shadows
-The light source is from the top-left corner of the icon.
+When an icon uses long shadows, the light source is from the top-left corner of the icon. When there is no long shadow, then the light source can be either from the top or top-left. To keep icons consistent, you are advised to use a top-left light source.
 
 ### Colours
 La Capitaine relies heavily on gradients but doesn't abuse it. In most cases, there shouldn't be more than two colours in a gradient. The colours used for gradients should not be too contrasting or subdued. The latest iterations of macOS and iOS aesthetics are good references to the degree of contrast and saturation required.
