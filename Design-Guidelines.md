@@ -41,7 +41,7 @@ Mimetype icons represent a type of file. Most of them use the metaphor of a phys
   * Must follow guidelines on fonts below.
   * Colour: `#FFF` (white)
   * Size: 40px
-  * Anchored centre (where y=24)
+  * Anchored centre using `text-anchor="middle"` with `x="24"`
 * The short description must be displayed against a shaded part at the bottom of the icon.
   * Height of shade part: 8px
   * Colour: `#000` (black)
