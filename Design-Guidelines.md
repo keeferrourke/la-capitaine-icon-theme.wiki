@@ -41,6 +41,7 @@ Mimetype icons represent a type of file. Most of them use the metaphor of a phys
   * Must follow guidelines on fonts below.
   * Colour: `#FFF` (white)
   * Size: 6 (no units)
+  * Kerning: -0.3
   * Anchored centre using `text-anchor="middle"` with `x="24"`
   * Depending on the text itself, the y-position can vary from 43 to 44. For example, if the text is "py" then the y-position is 43; if the text is "js" then the y-position is 43.5; if the text is "JAVA" then the y-position is 44. This is a process of trial and error. 
 * The short description must be displayed against a shaded part at the bottom of the icon.
@@ -86,13 +87,13 @@ Horizontal rectangles are usually used to convey dialog windows, such as the des
 Tilted squares convey motion and fun. They are generally used for creative applications like those for graphical manipulation and sound editing, recreational applications and games.
 
 Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the centre of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
-* Width: 36.8px
-* Height: 36.8px
+* Width: 37px
+* Height: 37px
 * Rounded corners: 2px
 * Basic template:
 ```
 <g transform="rotate(-8 24 24)">
-    <rect x="5.8" y="5.8" width="36.8" height="36.8" rx="2" />
+    <rect x="5.8" y="5.8" width="37" height="37" rx="2" />
 </g>
 ```
 ## Colours and Shadows
