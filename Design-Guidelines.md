@@ -64,8 +64,8 @@ Square icons can be used for any type of application.
 Circle icons can be used for any type of application. If the original icon is circular, then it is usually better to use a circle when redesigning it.
 * Radius: 22px
 * Optional border: 2px
-* Basic template: `<circ cx="24" cy="24" r="22" />`
-* Border template: `<circ cx="24" cy="24" r="20" fill="none" stroke="url(#border)" stroke-width="2" />`
+* Basic template: `<circle cx="24" cy="24" r="22" />`
+* Border template: `<circle cx="24" cy="24" r="20" fill="none" stroke="url(#border)" stroke-width="2" />`
 
 ### Vertical rectangle
 Vertical rectangles are used for mimetype icons and icons that require that shape (like calculators).
