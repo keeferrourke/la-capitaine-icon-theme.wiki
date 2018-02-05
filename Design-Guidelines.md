@@ -57,7 +57,7 @@ Icons are designed using predefined shapes and each have their own meaning. The 
 Square icons can be used for any type of application.
 * Width: 38px
 * Height: 38px
-* Rounded corners: 2px
+* Rounded corners: 3px
 * Basic template: `<rect x="5" y="5" width="38" height="38" rx="2" />`
 
 ### Circle
@@ -72,7 +72,7 @@ Vertical rectangles are used for mimetype icons and icons that require that shap
 
 * Width: 32px
 * Height: 44px
-* Rounded corners: 2px
+* Rounded corners: 3px
 * Basic template: `<rect x="8" y="2" width="32" height="44" rx="2" />`
 
 ### Horizontal rectangle
@@ -80,7 +80,7 @@ Horizontal rectangles are usually used to convey dialog windows, such as the des
 
 * Width: 44px
 * Height: 32px
-* Rounded corners: 2px
+* Rounded corners: 3px
 * Basic template: `<rect x="2" y="8" width="44" height="32" rx="2" />`
 
 ### Tilted square
@@ -89,7 +89,7 @@ Tilted squares convey motion and fun. They are generally used for creative appli
 Tilted square icons must be drawn as a square following the specifications below before rotating using `transform`. The rotation is 8&deg; anti-clockwise, with the centre of rotation at (24,24). The rotation `transform` should be applied to a parent `<g>` that contains every element in the icon.
 * Width: 37px
 * Height: 37px
-* Rounded corners: 2px
+* Rounded corners: 3px
 * Basic template:
 ```
 <g transform="rotate(-8 24 24)">
