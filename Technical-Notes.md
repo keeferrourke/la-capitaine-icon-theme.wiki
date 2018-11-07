@@ -40,7 +40,7 @@ sudo dnf install rust cargo
 cargo install svgcleaner
 ```
 
-[`tidy`](http://tidy.sourceforge.net/docs/tidy%5Fman.html) is a utility that formats XML, HTML, and XHTML documents into a readable, obfuscated, consistent style. Install it by running the following (or equivalent for your system):
+[`tidy`](http://tidy.sourceforge.net/docs/tidy%5Fman.html) is a utility that formats XML, HTML, and XHTML documents into a readable, unobfuscated, consistent style. Install it by running the following (or equivalent for your system):
 
 ```
 sudo dnf install tidy
