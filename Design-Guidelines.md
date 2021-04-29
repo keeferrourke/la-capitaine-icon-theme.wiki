@@ -19,7 +19,7 @@ When designing a new application icon, be sure to use the provided [template](ht
 
 Application icons should be sized at 44×44 px, centred on a 48×48 px canvas, with a 2px border. For irregularly sized icons, at least one dimension (x or y) should be 44px (wide or tall).
 
-Applicaiton icons are used loosely to mean scalable icons in the `apps`, `devices` and `places` folders. These icons are usually displayed larger than symbolic and status icons.
+Application icons are used loosely to mean scalable icons in the `apps`, `devices` and `places` folders. These icons are usually displayed larger than symbolic and status icons.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/Riotism/la-capitaine-icon-theme/master/mimetypes/scalable/application-image-tiff.svg?sanitize=true" alt="TIFF icon" />
